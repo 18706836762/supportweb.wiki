@@ -1,7 +1,7 @@
-## 《Technical support》
+## 《XiaoLi Learn to count support》
 
-#### author：Gao Yingjiao
-#### email：olaaka@163.com
+#### author：Qiao Zhi
+#### email：sr24721@21cn.com
 
 ## 《Privacy Policy》
 In this respect and protect all use of the service users' privacy.To provide you with more accurate, more personalized service, Baby Letter Match App will be in accordance with the provisions of the privacy policy use and disclosure of your personal information.But this application will be highly diligent, prudent obligation to treat such information.Except as otherwise provided in this privacy policy, without your prior consent, this application will not be the information disclosed or provided to third parties.This application will update this privacy policy from time to time.You agree that the application of service agreement, which as you have agreed to the entire content of the privacy policy.This privacy policy are an integral part of this application service agreement.
